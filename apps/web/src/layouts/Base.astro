@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import { getCollection } from "astro:content";
 import { detailUrl, type Locale, type ContentMeta } from "@expertcont/i18n";
+import { ORG_ID } from "../lib/jsonLd";
 import { site } from "../site";
 import {
   CONSENT_MAX_AGE_DAYS,
@@ -61,6 +62,7 @@ const {
 } = Astro.props;
 const siteUrl = import.meta.env.PUBLIC_SITE_URL ?? "https://expertcont.md";
 const canonical = `${siteUrl}${path}`;
+const markdownHref = `${siteUrl}${path === "/" ? "/index.md" : `${path.replace(/\/$/, "")}.md`}`;
 
 const gtmId = import.meta.env.PUBLIC_GTM_ID as string | undefined;
 const ga4Id = import.meta.env.PUBLIC_GA4_ID as string | undefined;
@@ -122,7 +124,11 @@ const sameAs = [
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "AccountingService",
+  "@id": ORG_ID,
   name: site.business.name,
+  ...(site.business.legalName && { legalName: site.business.legalName }),
+  ...(site.business.idno && { taxID: site.business.idno }),
+  knowsLanguage: ["ro", "ru", "en"],
   slogan: site.business.slogan,
   foundingDate: site.business.foundingDate,
   numberOfEmployees: {
@@ -159,8 +165,8 @@ const organizationJsonLd = {
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 47.02536313902645,
-    longitude: 28.83902617001159,
+    latitude: site.business.address.geo.latitude,
+    longitude: site.business.address.geo.longitude,
   },
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
@@ -298,6 +304,7 @@ const organizationJsonLd = {
     <link rel="apple-touch-icon" sizes="128x128" href="/icons/favicon-128x128.png" />
 
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="text/markdown" href={markdownHref} />
     <link rel="alternate" hreflang="ro" href={`${siteUrl}${alts.ro}`} />
     <link rel="alternate" hreflang="ru" href={`${siteUrl}${alts.ru}`} />
     <link rel="alternate" hreflang="en" href={`${siteUrl}${alts.en}`} />

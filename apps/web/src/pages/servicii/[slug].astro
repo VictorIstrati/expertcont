@@ -16,7 +16,7 @@ import {
 } from "../../components/service/UkraineExpertSection";
 import { bookingSlugFor } from "../../lib/bookingSlugs";
 import type { IconName } from "@expertcont/ui";
-import { serviceJsonLd, breadcrumbListJsonLd } from "../../lib/jsonLd";
+import { serviceJsonLd, breadcrumbListJsonLd, faqPageJsonLd } from "../../lib/jsonLd";
 
 export const getStaticPaths = (async () => {
   const metas = await getCollection("services-meta");
@@ -78,6 +78,7 @@ const jsonLd = [
     { name: meta.titles[locale], url: servicePath },
   ]),
   ...(meta.id === "ukrainians" ? [ukraineExpertJsonLd(locale, servicePath)] : []),
+  ...(pageData && pageData.faqItems.length > 0 ? [faqPageJsonLd(pageData.faqItems)] : []),
 ];
 ---
 

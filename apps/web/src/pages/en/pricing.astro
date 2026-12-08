@@ -1,4 +1,5 @@
 ---
+import { ORG_ID } from "../../lib/jsonLd";
 import Base from "../../layouts/Base.astro";
 import PageShell from "../../components/PageShell.astro";
 import { PricingIsland } from "../../components/pricing/PricingIsland";
@@ -33,7 +34,7 @@ const pricingJsonLd = [
         "@type": "Service",
         name: t.name[locale],
         serviceType: "Accounting",
-        provider: { "@type": "Organization", name: site.business.name },
+        provider: { "@id": ORG_ID },
         areaServed: { "@type": "Country", name: "Moldova" },
       },
       price: t.price,

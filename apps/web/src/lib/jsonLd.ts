@@ -2,6 +2,9 @@ import type { Locale } from "@expertcont/i18n";
 
 const SITE_URL = import.meta.env.PUBLIC_SITE_URL ?? "https://expertcont.md";
 
+export const ORG_ID = `${SITE_URL}/#organization`;
+const orgRef = { "@id": ORG_ID };
+
 export interface BreadcrumbItem {
   name: string;
   url: string;
@@ -30,6 +33,7 @@ export interface ArticleInput {
   locale: Locale | "uk";
   imageUrl?: string;
   section?: string;
+  citations?: { name: string; url: string }[];
 }
 
 export function articleJsonLd(a: ArticleInput) {
@@ -51,13 +55,14 @@ export function articleJsonLd(a: ArticleInput) {
     dateModified: a.dateModified ?? a.datePublished,
     inLanguage: a.locale,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${a.url}` },
-    publisher: {
-      "@type": "Organization",
-      name: "ExpertCont",
-      logo: { "@type": "ImageObject", url: `${SITE_URL}/logos/logo-vertical.png` },
-    },
-    ...(a.author ? { author: { "@type": "Organization", name: a.author, url: SITE_URL } } : {}),
+    publisher: orgRef,
+    ...(a.author ? { author: orgRef } : {}),
     ...(a.section ? { articleSection: a.section } : {}),
+    ...(a.citations && a.citations.length > 0
+      ? {
+          citation: a.citations.map((c) => ({ "@type": "Legislation", name: c.name, url: c.url })),
+        }
+      : {}),
   };
 }
 
@@ -98,7 +103,7 @@ export function personJsonLd(p: PersonInput) {
     alumniOf: { "@type": "CollegeOrUniversity", name: p.alumniOf },
     knowsLanguage: p.knowsLanguage,
     knowsAbout: p.knowsAbout,
-    worksFor: { "@type": "Organization", name: "ExpertCont", url: SITE_URL },
+    worksFor: orgRef,
     mainEntityOfPage: `${SITE_URL}${p.url}`,
   };
 }
@@ -118,11 +123,7 @@ export function serviceJsonLd(s: ServiceInput) {
     description: s.description,
     inLanguage: s.locale,
     serviceType: s.name,
-    provider: {
-      "@type": "Organization",
-      name: "ExpertCont",
-      url: SITE_URL,
-    },
+    provider: orgRef,
     areaServed: { "@type": "Country", name: "Moldova" },
     url: `${SITE_URL}${s.url}`,
   };

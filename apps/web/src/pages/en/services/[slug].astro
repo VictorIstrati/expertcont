@@ -5,7 +5,7 @@ import Base from "../../../layouts/Base.astro";
 import PageShell from "../../../components/PageShell.astro";
 import { Container, Section } from "@expertcont/ui";
 import { homeUrl, sectionUrl, detailUrl, type Locale, type ContentMeta } from "@expertcont/i18n";
-import { serviceJsonLd, breadcrumbListJsonLd } from "../../../lib/jsonLd";
+import { serviceJsonLd, breadcrumbListJsonLd, faqPageJsonLd } from "../../../lib/jsonLd";
 import { ServiceDetailBody } from "../../../components/service/ServiceDetailBody";
 import { ServiceSidebar } from "../../../components/service/ServiceSidebar";
 import { ServiceCTAStrip } from "../../../components/service/ServiceCTAStrip";
@@ -78,6 +78,7 @@ const jsonLd = [
     { name: meta.titles[locale], url: servicePath },
   ]),
   ...(meta.id === "ukrainians" ? [ukraineExpertJsonLd(locale, servicePath)] : []),
+  ...(pageData && pageData.faqItems.length > 0 ? [faqPageJsonLd(pageData.faqItems)] : []),
 ];
 ---
 

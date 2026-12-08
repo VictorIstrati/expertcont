@@ -15,7 +15,7 @@ import {
 import { ukrainePageCopyUk } from "../../components/service/ukrainePageCopy.uk";
 import { UKRAINE_BOOKING_SLUG } from "../../components/service/ukraineCatalogue";
 import type { IconName } from "@expertcont/ui";
-import { serviceJsonLd, breadcrumbListJsonLd } from "../../lib/jsonLd";
+import { serviceJsonLd, breadcrumbListJsonLd, faqPageJsonLd } from "../../lib/jsonLd";
 
 const UA_PATH = "/ua/konsulski-posluhy";
 
@@ -70,6 +70,7 @@ const jsonLd = [
     { name: title, url: UA_PATH },
   ]),
   ukraineExpertJsonLd("uk", UA_PATH),
+  ...(ukrainePageCopyUk.faqItems.length > 0 ? [faqPageJsonLd(ukrainePageCopyUk.faqItems)] : []),
 ];
 ---
 

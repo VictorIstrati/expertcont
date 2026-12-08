@@ -61,6 +61,8 @@ const calculatorStrings = z.object({
 const SiteSchema = z.object({
   business: z.object({
     name: z.string(),
+    legalName: z.string(),
+    idno: z.string(),
     foundingDate: z.string(),
     employees: z.object({ min: z.number().int().positive(), max: z.number().int().positive() }),
     slogan: z.string(),

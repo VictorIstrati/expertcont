@@ -12,6 +12,9 @@
 business:
   # Brand name — used everywhere: JSON-LD name, footer copyright, legal text.
   name: "ExpertCont"
+  # Registered company name and state ID (IDNO), as in the legal pages.
+  legalName: "Right Consult Company S.R.L."
+  idno: "1022600002005"
   # ISO year of incorporation — surfaces as schema.org/foundingDate.
   foundingDate: "2022"
   # Headcount band for JSON-LD numberOfEmployees (QuantitativeValue).

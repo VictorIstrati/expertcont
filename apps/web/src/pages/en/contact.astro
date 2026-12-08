@@ -1,4 +1,5 @@
 ---
+import { ORG_ID } from "../../lib/jsonLd";
 import Base from "../../layouts/Base.astro";
 import PageShell from "../../components/PageShell.astro";
 import { ContactIsland } from "../../components/contact/ContactIsland";
@@ -22,6 +23,7 @@ const contactJsonLd = [
     inLanguage: "en",
     mainEntity: {
       "@type": "AccountingService",
+      "@id": ORG_ID,
       name: site.business.name,
       telephone: site.business.phone,
       email: site.business.email,

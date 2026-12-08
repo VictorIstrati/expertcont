@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import { ORG_ID } from "../../../lib/jsonLd";
 import Base from "../../../layouts/Base.astro";
 import PageShell from "../../../components/PageShell.astro";
 import { Container, PageHeader, Section } from "@expertcont/ui";
@@ -48,7 +49,7 @@ const servicesJsonLd = [
           url: `${siteUrl}${detailUrl("services", s, locale)}`,
           serviceType: s.titles[locale],
           areaServed: { "@type": "Country", name: "Republic of Moldova" },
-          provider: { "@type": "AccountingService", name: "ExpertCont" },
+          provider: { "@id": ORG_ID },
         },
       })),
     },
