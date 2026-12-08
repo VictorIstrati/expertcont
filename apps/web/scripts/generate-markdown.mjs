@@ -15,10 +15,12 @@ import { fileURLToPath } from "node:url";
 import fg from "fast-glob";
 import { load } from "cheerio";
 import TurndownService from "turndown";
+import yaml from "yaml";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const DIST = join(ROOT, "..", "dist");
 const SITE_URL = process.env.PUBLIC_SITE_URL ?? "https://expertcont.md";
+const SITE = yaml.parse(await readFile(join(ROOT, "..", "src", "site", "site.yml"), "utf8"));
 
 const turndown = new TurndownService({
   headingStyle: "atx",
@@ -125,6 +127,7 @@ function categorize(path) {
     Services: ["servicii", "uslugi", "services"],
     Blog: ["blog"],
     Guides: ["ghiduri", "rukovodstva", "guides"],
+    Industries: ["domenii", "otrasli", "industries"],
     About: ["despre-noi", "o-nas", "about"],
     Contact: ["contact", "kontakty"],
     FAQ: ["intrebari-frecvente", "voprosy", "faq"],
@@ -162,9 +165,10 @@ function categorize(path) {
           Services: 3,
           Blog: 4,
           Guides: 5,
-          About: 6,
-          FAQ: 7,
-          Reviews: 8,
+          Industries: 6,
+          About: 7,
+          FAQ: 8,
+          Reviews: 9,
         }[
           section
         ] ?? 9;
@@ -193,6 +197,25 @@ function pathFromCanonical(canonical) {
   } catch {
     return null;
   }
+}
+
+function buildKeyFacts() {
+  const b = SITE.business;
+  const tiers = SITE.pricing.tiers;
+  const minPrice = Math.min(...tiers.map((t) => t.price));
+  const facts = [
+    `Company: ${b.name}${b.legalName ? ` (${b.legalName})` : ""}${b.idno ? `, IDNO ${b.idno}` : ""}`,
+    `Founded: ${b.foundingDate}; team of ${b.employees.min}–${b.employees.max} specialists with 15+ years of combined experience`,
+    `Address: ${b.address.street.en}, ${b.address.city.en}, ${b.address.postalCode}, ${b.address.countryName.en}`,
+    `Phone: ${b.phone}; email: ${b.email}; hours: ${b.hours.en}`,
+    `Languages: Romanian, Russian, English (Ukrainian for consular services)`,
+    `Accounting packages (monthly, VAT excluded): ${tiers
+      .map((t) => `${t.name.en} ${t.price} MDL`)
+      .join(", ")}; from ${minPrice} MDL/month`,
+    `Clients: SRL, SA, ÎI, NGOs and IT Park residents in Moldova, including companies with foreign founders`,
+    `Services: accounting and tax reporting, payroll and HR, legal, financial audit, business consulting, IT`,
+  ];
+  return ["## Key facts", "", ...facts.map((f) => `- ${f}`), ""];
 }
 
 function buildLlmsTxt(entries) {
@@ -226,13 +249,15 @@ function buildLlmsTxt(entries) {
   lines.push("# ExpertCont");
   lines.push("");
   lines.push(
-    "> Servicii de contabilitate, evidență contabilă, consultanță juridică, HR și IT pentru companii din Republica Moldova. Pachete transparente de la 2499 MDL/lună (Start, Standard, Premium). Instrumente gratuite: calculatoare de salariu, TVA, dividende, concediu, penalități de întârziere, IT Park și contabilitate, plus generator de facturi. Servicii consulare și juridice pentru cetățenii Ucrainei din Moldova. Site în română, rusă și engleză, cu pagini în ucraineană pentru cetățenii Ucrainei.",
+    `> Servicii de contabilitate, evidență contabilă, consultanță juridică, HR și IT pentru companii din Republica Moldova. Pachete transparente de la ${Math.min(...SITE.pricing.tiers.map((t) => t.price))} MDL/lună (Start, Standard, Premium). Instrumente gratuite: calculatoare de salariu, TVA, dividende, concediu, penalități de întârziere, IT Park și contabilitate, plus generator de facturi. Servicii consulare și juridice pentru cetățenii Ucrainei din Moldova. Site în română, rusă și engleză, cu pagini în ucraineană pentru cetățenii Ucrainei.`,
   );
   lines.push("");
   lines.push(
     "ExpertCont is an accounting firm based in Chișinău, Moldova, serving SRL, SA, ÎI and NGO clients across the country. It also helps Ukrainian citizens living in Moldova with consular documents, Diia, pensions, family cases before Ukrainian courts and residence in Moldova; those pages are also published in Ukrainian under `/ua/`. The free tools section (`/instrumente`, `/ru/instrumenty`, `/en/tools`) offers calculators based on 2026 Moldovan tax and labour law: gross–net salary, VAT, dividend vs salary, annual leave and sick pay, late-payment interest (BNM base rate), IT Park savings and accounting fees, plus an invoice generator. Every page on this site is also available as clean Markdown by appending `.md` to the URL (e.g. `/preturi` → `/preturi.md`). Links below point to those Markdown views.",
   );
   lines.push("");
+
+  lines.push(...buildKeyFacts());
 
   // Move Home up first explicitly.
   const homeEntries = bySection.get("Home") ?? [];
@@ -246,7 +271,17 @@ function buildLlmsTxt(entries) {
   }
 
   // Then main content sections in declared order.
-  const MAIN = ["Pricing", "Free tools", "Services", "Blog", "Guides", "About", "FAQ", "Reviews"];
+  const MAIN = [
+    "Pricing",
+    "Free tools",
+    "Services",
+    "Blog",
+    "Guides",
+    "Industries",
+    "About",
+    "FAQ",
+    "Reviews",
+  ];
   for (const sec of MAIN) {
     // Combine index + detail entries under one heading; index pages first.
     const index = bySection.get(sec) ?? [];
@@ -324,7 +359,7 @@ async function main() {
   // and any UTF-8 in titles/descriptions is fine since llms.txt consumers
   // are LLMs that read raw bytes).
   const llmsTxt = buildLlmsTxt(llmsEntries);
-  await writeFile(join(DIST, "llms.txt"), `﻿${llmsTxt}`, "utf8");
+  await writeFile(join(DIST, "llms.txt"), llmsTxt, "utf8");
 
   console.log(
     `[generate-markdown] wrote ${written} .md file(s) + llms.txt (${llmsEntries.length} entries)` +
