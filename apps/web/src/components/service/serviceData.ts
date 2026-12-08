@@ -3,6 +3,9 @@ import type { AccordionItem } from "@expertcont/ui";
 import { site } from "../../site";
 
 const SITE_PHONE = site.business.phone;
+const START_PRICE = Math.min(...site.pricing.tiers.map((t) => t.price));
+const START_PRICE_SPACED = String(START_PRICE).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+const START_PRICE_COMMA = String(START_PRICE).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 
 /**
  * Dedicated line for the Ukrainian consular service, answered separately from
@@ -131,7 +134,7 @@ const data: Record<ServiceId, Record<Locale, ServicePageData>> = {
         },
       ],
       pricing: {
-        priceLabel: "Începând de la 1 500 MDL/lună",
+        priceLabel: `Începând de la ${START_PRICE_SPACED} MDL/lună`,
         features: ["Manager dedicat", "Răspuns < 4h", "Raport lunar inclus", "Suport prioritar"],
         ctaLabel: "Programează consultație",
         callLabel: `Sună-ne · ${SITE_PHONE}`,
@@ -222,7 +225,7 @@ const data: Record<ServiceId, Record<Locale, ServicePageData>> = {
         },
       ],
       pricing: {
-        priceLabel: "От 1 500 MDL/мес.",
+        priceLabel: `От ${START_PRICE_SPACED} MDL/мес.`,
         features: [
           "Персональный менеджер",
           "Ответ < 4 ч",
@@ -318,7 +321,7 @@ const data: Record<ServiceId, Record<Locale, ServicePageData>> = {
         },
       ],
       pricing: {
-        priceLabel: "From MDL 1,500/mo",
+        priceLabel: `From MDL ${START_PRICE_COMMA}/mo`,
         features: [
           "Dedicated manager",
           "Response < 4h",
