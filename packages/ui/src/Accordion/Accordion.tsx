@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { Icon } from "../Icon";
 
 export interface AccordionItem {
@@ -8,10 +8,12 @@ export interface AccordionItem {
 
 export function Accordion({ items }: { items: AccordionItem[] }) {
   const [open, setOpen] = useState<number | null>(null);
+  const baseId = useId();
   return (
     <div className="flex flex-col gap-3">
       {items.map((it, i) => {
         const isOpen = open === i;
+        const panelId = `${baseId}-${i}`;
         return (
           <div
             key={it.q}
@@ -21,6 +23,9 @@ export function Accordion({ items }: { items: AccordionItem[] }) {
             ].join(" ")}
           >
             <button
+              type="button"
+              aria-expanded={isOpen}
+              aria-controls={panelId}
               onClick={() => setOpen(isOpen ? null : i)}
               className="w-full px-6 py-6 flex items-center justify-between text-left gap-4"
             >
@@ -36,11 +41,13 @@ export function Accordion({ items }: { items: AccordionItem[] }) {
                 <Icon name="plus" size={20} />
               </span>
             </button>
-            {isOpen && (
-              <div className="fade-in px-6 pb-6 pt-0 text-text-secondary leading-relaxed text-base">
-                {it.a}
-              </div>
-            )}
+            <div
+              id={panelId}
+              hidden={!isOpen}
+              className="fade-in px-6 pb-6 pt-0 text-text-secondary leading-relaxed text-base"
+            >
+              {it.a}
+            </div>
           </div>
         );
       })}

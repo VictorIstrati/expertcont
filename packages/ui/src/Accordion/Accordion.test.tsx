@@ -14,15 +14,15 @@ describe("Accordion", () => {
     expect(screen.getByText("How do I start?")).toBeInTheDocument();
   });
 
-  it("does not show answer initially", () => {
+  it("keeps answers in the markup but hidden initially", () => {
     render(<Accordion items={items} />);
-    expect(screen.queryByText("Accounting and HR services.")).toBeNull();
+    expect(screen.getByText("Accounting and HR services.")).not.toBeVisible();
   });
 
   it("shows answer after clicking a question", () => {
     render(<Accordion items={items} />);
     fireEvent.click(screen.getByText("What do you offer?"));
-    expect(screen.getByText("Accounting and HR services.")).toBeInTheDocument();
+    expect(screen.getByText("Accounting and HR services.")).toBeVisible();
   });
 
   it("closes the item when clicked again", () => {
@@ -30,6 +30,6 @@ describe("Accordion", () => {
     const btn = screen.getByText("What do you offer?");
     fireEvent.click(btn);
     fireEvent.click(btn);
-    expect(screen.queryByText("Accounting and HR services.")).toBeNull();
+    expect(screen.getByText("Accounting and HR services.")).not.toBeVisible();
   });
 });
