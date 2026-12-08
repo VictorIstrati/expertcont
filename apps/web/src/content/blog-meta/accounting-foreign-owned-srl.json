@@ -1,0 +1,52 @@
+{
+  "id": "accounting-foreign-owned-srl",
+  "slugs": {
+    "ro": "contabilitate-srl-fondator-strain-moldova",
+    "ru": "bukhgalteriya-ooo-inostrannyi-uchreditel-moldova",
+    "en": "accounting-foreign-owned-company-moldova"
+  },
+  "titles": {
+    "ro": "Contabilitatea unui SRL cu fondator străin în Moldova: ce trebuie să știi în 2026",
+    "ru": "Бухгалтерия ООО с иностранным учредителем в Молдове: что нужно знать в 2026 году",
+    "en": "Accounting for a foreign-owned company in Moldova: what you need to know in 2026"
+  },
+  "summaries": {
+    "ro": "Dividende cu 6% reținere la sursă și cote reduse prin convenții, plăți către nerezidenți, administrator din străinătate, semnătura electronică și beneficiarul efectiv. Ce se schimbă în contabilitatea unui SRL cu fondator străin.",
+    "ru": "Дивиденды с удержанием 6% и пониженные ставки по соглашениям, выплаты нерезидентам, администратор за границей, электронная подпись и бенефициар. Что меняется в бухгалтерии ООО с иностранным учредителем.",
+    "en": "6% withholding on dividends and lower treaty rates, payments to non-residents, a director abroad, electronic signatures and beneficial ownership. What changes in the accounting of a foreign-owned company in Moldova."
+  },
+  "keyPoints": {
+    "ro": [
+      "Un SRL cu asociat străin ține contabilitatea după aceleași reguli ca orice SRL: Legea nr. 287/2017, Codul fiscal și dări de seamă până pe 25 a lunii următoare.",
+      "La dividendele plătite unui asociat nerezident, firma reține 6% la sursă, iar o cotă mai mică din convenție se aplică doar cu certificat de rezidență prezentat înainte de plată.",
+      "Alte venituri din Moldova plătite nerezidenților, cum sunt dobânzile sau redevențele, au în general reținere de 12% și se raportează în nota INR14.",
+      "Administratorul poate conduce firma din străinătate prin contract de administrare; dacă lucrează în Moldova, are nevoie de drept de ședere în scop de muncă.",
+      "Beneficiarul efectiv se declară la ASP și se actualizează la fiecare schimbare de asociați, la fel și la bancă."
+    ],
+    "ru": [
+      "ООО с иностранным участником ведёт учёт по тем же правилам, что и любое ООО: Закон № 287/2017, Налоговый кодекс и отчёты до 25-го числа следующего месяца.",
+      "С дивидендов участнику-нерезиденту компания удерживает 6% у источника, а более низкая ставка по соглашению применяется только с сертификатом резидентства до выплаты.",
+      "Другие доходы из молдавского источника, выплачиваемые нерезидентам, например проценты или роялти, как правило, облагаются по ставке 12% и отражаются в справке INR14.",
+      "Администратор может управлять компанией из-за рубежа по договору управления; если он работает в Молдове, ему нужно право на пребывание с целью работы.",
+      "Бенефициарный собственник заявляется в ASP и обновляется при каждой смене участников, а также в банке."
+    ],
+    "en": [
+      "An SRL with a foreign shareholder keeps its books under the same rules as any SRL: Law no. 287/2017, the Tax Code and returns due by the 25th of the following month.",
+      "On dividends paid to a non-resident shareholder the company withholds 6% at source; a lower treaty rate applies only with a residence certificate provided before payment.",
+      "Other Moldovan-source income paid to non-residents, such as interest or royalties, generally carries 12% withholding and is reported in the INR14 note.",
+      "The director can run the company from abroad under a management contract; if they work in Moldova, they need a residence right for work purposes.",
+      "The beneficial owner is declared to the ASP and updated whenever shareholders change, and at the bank as well."
+    ]
+  },
+  "category": {
+    "ro": "Contabilitate",
+    "ru": "Бухгалтерия",
+    "en": "Accounting"
+  },
+  "readTime": 9,
+  "featured": false,
+  "author": "Echipa ExpertCont",
+  "cover": "/service-accounting.webp",
+  "updated": "2026-12-08",
+  "publishedAt": "2026-12-08"
+}
