@@ -15,6 +15,29 @@
     "ru": "Личное освобождение 40 020 леев, дивиденды по 8%, НДС 12% в HoReCa и рост акцизов. Что несёт налоговая политика 2027, с примерами расчётов и шагами для ООО.",
     "en": "A 40,020 lei personal exemption, 8% dividend tax, 12% HoReCa VAT and higher excise. What Moldova's 2027 tax policy brings, with worked examples and next steps for companies."
   },
+  "keyPoints": {
+    "ro": [
+      "Pe 8 septembrie 2026, Guvernul a aprobat doar proiectul politicii fiscale 2027; nu e lege în vigoare, iar cifrele se pot schimba.",
+      "Scutirea personală crește de la 29.700 la 40.020 lei pe an, adică până la 1.238 lei mai puțin impozit pe an pentru un salariat.",
+      "Dividendele din profitul obținut începând cu 2027 se impozitează cu 8% în loc de 6%, iar câștigul de capital cu 12% pe tot câștigul.",
+      "TVA în HoReCa urcă de la 8% la 12%, iar coletele din străinătate de până la 150 de euro intră sub TVA de la 1 octombrie 2026.",
+      "Regimul de 4% se pierde dacă peste 25% din venituri vin din consultanță, față de pragul actual de 60%."
+    ],
+    "ru": [
+      "8 сентября 2026 года Правительство одобрило лишь проект налоговой политики на 2027 год; это не действующий закон, и цифры могут измениться.",
+      "Личное освобождение растёт с 29 700 до 40 020 леев в год, то есть работник платит до 1 238 леев налога в год меньше.",
+      "Дивиденды из прибыли, полученной начиная с 2027 года, облагаются по ставке 8% вместо 6%, а прирост капитала — 12% со всей суммы.",
+      "НДС в HoReCa поднимается с 8% до 12%, а посылки из-за рубежа до 150 евро попадают под НДС с 1 октября 2026 года.",
+      "Режим 4% теряется, если более 25% доходов приходится на консалтинг; сейчас порог составляет 60%."
+    ],
+    "en": [
+      "On 8 September 2026 the Government approved only a draft of the 2027 tax policy; it is not law yet and the numbers may change.",
+      "The personal exemption rises from 29,700 to 40,020 lei a year, meaning up to 1,238 lei less tax a year for an employee.",
+      "Dividends from profit earned from 2027 onwards are taxed at 8% instead of 6%, and capital gains at 12% on the full gain.",
+      "VAT for HoReCa goes from 8% to 12%, and parcels from abroad worth up to €150 come under VAT from 1 October 2026.",
+      "A company loses the 4% regime if more than 25% of its income comes from consulting, down from today's 60% limit."
+    ]
+  },
   "category": {
     "ro": "Fiscalitate",
     "ru": "Налоги",

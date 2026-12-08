@@ -15,6 +15,29 @@
     "ru": "6 ключевых условий для любого коммерческого договора между ООО в Молдове: предмет, сроки, интеллектуальная собственность, конфиденциальность, ответственность, юрисдикция. С примерами формулировок и ссылками на Гражданский кодекс.",
     "en": "The 6 essential clauses for any commercial contract between LLCs in Moldova: subject, deadlines, intellectual property, confidentiality, liability, jurisdiction. With drafting examples and references to the Civil Code."
   },
+  "keyPoints": {
+    "ro": [
+      "Litigiile privind interpretarea livrabilelor durează în medie 8–18 luni în fond, cu costuri de la 50.000 MDL care pot depăși 200.000 MDL.",
+      "Penalitățile uzuale de întârziere în Moldova sunt de 0,1–0,5% pe zi, cu limită cumulată; modelul propus: 0,1% pe zi, maximum 20% din valoarea contractului.",
+      "Conform Legii nr. 139/2010, drepturile asupra unei creații aparțin autorului; drepturile patrimoniale trec la beneficiar doar printr-un contract scris.",
+      "De la 1 ianuarie 2026, relația cu un prestator persoană fizică poate fi reclasificată ca raport de muncă dacă nu îndeplinește condițiile art. 24 alin. (11¹).",
+      "Redactarea profesională a unui contract costă sub 1% din valoarea acestuia, iar un litigiu generat de redactare deficitară depășește constant 10–15%."
+    ],
+    "ru": [
+      "Споры о толковании результатов длятся в среднем 8–18 месяцев в первой инстанции, расходы — от 50 000 MDL и могут превысить 200 000 MDL.",
+      "Обычный предел пени в Молдове — 0,1–0,5% в день с совокупным лимитом; в образце — 0,1% в день, но не более 20% стоимости договора.",
+      "По Закону №139/2010 права на произведение принадлежат автору; имущественные права переходят к заказчику только по письменному договору.",
+      "С 1 января 2026 года отношения с исполнителем — физическим лицом могут быть переквалифицированы в трудовые, если не выполнены условия ст. 24 ч. (11¹).",
+      "Профессиональная редакция договора стоит менее 1% от его стоимости, а спор из-за некачественной редакции стабильно превышает 10–15%."
+    ],
+    "en": [
+      "Disputes over the interpretation of deliverables last on average 8–18 months at first instance, with costs from MDL 50,000 and potentially over MDL 200,000.",
+      "Customary late-payment penalties in Moldova are 0.1–0.5% per day with a cumulated cap; the sample clause sets 0.1% per day, capped at 20% of the contract value.",
+      "Under Law no. 139/2010, rights over a creation belong to the author; economic rights pass to the client only under a written contract.",
+      "Since 1 January 2026, a relationship with an individual service provider may be reclassified as employment if the conditions of art. 24 para. (11¹) are not met.",
+      "Professional contract drafting costs below 1% of the contract value, while a dispute caused by deficient drafting consistently exceeds 10–15%."
+    ]
+  },
   "category": {
     "ro": "Juridic",
     "ru": "Юридическое",
@@ -22,7 +45,7 @@
   },
   "readTime": 12,
   "featured": false,
-  "author": "Oleg Balan",
+  "author": "Echipa ExpertCont",
   "cover": "/blog-commercial-contracts.webp",
   "updated": "2026-05-25",
   "publishedAt": "2026-05-11"

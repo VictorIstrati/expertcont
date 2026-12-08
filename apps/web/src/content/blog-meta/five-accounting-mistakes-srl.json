@@ -15,6 +15,29 @@
     "ru": "Пять бухгалтерских ошибок, которые обходятся ООО в Молдове в десятки тысяч леев в год. Анализ с конкретными примерами, суммами и решениями для 2026.",
     "en": "Five accounting mistakes that cost Moldovan LLCs tens of thousands of MDL per year. Analysis with concrete examples, amounts, and solutions updated for 2026."
   },
+  "keyPoints": {
+    "ro": [
+      "Pragul de înregistrare ca plătitor de TVA a fost majorat prin Legea nr. 318/2025 la 1.500.000 MDL, iar de la 1 martie 2026 la 1.700.000 MDL, cumulat pe 12 luni.",
+      "Înregistrarea tardivă se plătește din rezultatul firmei: la vânzări de 700.000 MDL realizate fără înregistrare, TVA datorată retroactiv este de 140.000 MDL.",
+      "De la 1 ianuarie 2026, un colaborator de 30.000 MDL/lună reclasificat ca angajat poate costa aproximativ 175.000 MDL retroactiv pentru un singur an.",
+      "Cheltuielile personale plătite din contul SRL-ului devin nedeductibile și pot fi reclasificate de SFS ca dividend mascat (6%) sau ca remunerație.",
+      "Dividendele se distribuie doar după aprobarea situațiilor financiare anuale, prin hotărâre formală a asociaților și cu reținerea la sursă a impozitului de 6%."
+    ],
+    "ru": [
+      "Закон №318/2025 повысил порог обязательной регистрации плательщиком НДС до 1 500 000 MDL, а с 1 марта 2026 года — до 1 700 000 MDL за 12 месяцев.",
+      "Запоздалая регистрация оплачивается из результата компании: с 700 000 MDL продаж без регистрации доначисляется 140 000 MDL НДС задним числом.",
+      "С 1 января 2026 года подрядчик с оплатой 30 000 MDL/мес., переквалифицированный в работника, обходится примерно в 175 000 MDL задним числом за год.",
+      "Личные расходы со счёта ООО становятся невычитаемыми и могут быть переквалифицированы ГНС как скрытые дивиденды (6%) или как вознаграждение.",
+      "Дивиденды распределяются только после утверждения годовой финансовой отчётности, по формальному решению общего собрания участников и с удержанием 6% налога у источника."
+    ],
+    "en": [
+      "Law no. 318/2025 raised the mandatory VAT registration threshold to 1,500,000 MDL, and to 1,700,000 MDL from 1 March 2026, over 12 consecutive months.",
+      "Late VAT registration comes out of the firm's bottom line: on 700,000 MDL of sales made while unregistered, retroactive VAT is 140,000 MDL.",
+      "Since 1 January 2026, a 30,000 MDL/month contractor reclassified as an employee can cost about 175,000 MDL retroactively for a single year.",
+      "Personal expenses paid from the LLC's account become non-deductible and can be reclassified by the STS as a disguised dividend (6%) or as remuneration.",
+      "Dividends require approved annual financial statements, a formal shareholders' resolution and the 6% tax withheld at source before any payout."
+    ]
+  },
   "category": {
     "ro": "Contabilitate",
     "ru": "Бухгалтерия",
@@ -22,7 +45,7 @@
   },
   "readTime": 9,
   "featured": false,
-  "author": "Oleg Balan",
+  "author": "Echipa ExpertCont",
   "cover": "/blog-five-mistakes-srl.webp",
   "updated": "2026-05-25",
   "publishedAt": "2026-04-13"

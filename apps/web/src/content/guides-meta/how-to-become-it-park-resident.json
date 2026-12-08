@@ -15,6 +15,29 @@
     "ru": "Пошаговое руководство по получению статуса резидента Moldova IT Park в 2026: условия, процесс подачи, расчёт единого налога 7%, ежемесячные и годовые обязательства, обязательный аудит.",
     "en": "Step-by-step guide to obtaining Moldova IT Park resident status in 2026: eligibility criteria, application process, calculation of the 7% single tax, monthly and annual obligations, mandatory audit."
   },
+  "keyPoints": {
+    "ro": [
+      "Impozitul unic de 7% din vânzări înlocuiește șapte obligații fiscale, inclusiv impozitul pe profit, CAS și CNAM, și este garantat prin lege până în 2035.",
+      "Cel puțin 70% din veniturile din vânzări trebuie să provină din activități eligibile, cu cel mult 2 luni pe an sub prag și media anuală de minimum 70%.",
+      "În 2026, impozitul unic minim este de 5.220 MDL pe lună per angajat; se plătește suma mai mare dintre 7% din venituri și acest minim.",
+      "Administrația MITP examinează un dosar complet în cel mult 7 zile lucrătoare, iar regimul special se aplică din luna următoare semnării contractului de rezident.",
+      "Declarația IU17 și plata se fac până pe 25 a lunii următoare, iar rezultatele verificării anuale obligatorii se transmit până la 30 aprilie."
+    ],
+    "ru": [
+      "Единый налог 7% от доходов от продаж заменяет семь налоговых обязательств, включая налог на прибыль, CAS и CNAM, и гарантирован законом до 2035 года.",
+      "Не менее 70% доходов от продаж должны поступать от допустимых видов деятельности, с допуском до 2 месяцев в году ниже порога при среднегодовом ≥70%.",
+      "В 2026 году минимальный единый налог — 5 220 MDL в месяц на сотрудника; уплачивается большая из сумм: 7% от доходов или этот минимум.",
+      "Администрация MITP рассматривает полный пакет документов не более 7 рабочих дней, а специальный режим применяется с месяца, следующего за подписанием договора резидента.",
+      "Декларация IU17 и уплата — до 25 числа следующего месяца, а результаты обязательной ежегодной проверки передаются до 30 апреля."
+    ],
+    "en": [
+      "The 7% single tax on sales revenue replaces seven tax obligations, including corporate income tax, CAS and CNAM, and is guaranteed by law until 2035.",
+      "At least 70% of sales revenue must come from eligible activities, with at most 2 months a year below the threshold and an annual average of at least 70%.",
+      "In 2026 the minimum single tax is MDL 5,220 per employee per month; you pay the larger of 7% of revenue and that minimum.",
+      "The MITP Administration examines a complete application within at most 7 working days, and the special regime applies from the month after the resident contract is signed.",
+      "The IU17 declaration and payment are due by the 25th of the following month, and annual compliance check results must be submitted by April 30."
+    ]
+  },
   "category": {
     "ro": "IT Park",
     "ru": "IT Park",
@@ -22,7 +45,7 @@
   },
   "readTime": 18,
   "featured": true,
-  "author": "Oleg Balan",
+  "author": "Echipa ExpertCont",
   "cover": "/guide-it-park-moldova.webp",
   "updated": "2026-05-25",
   "publishedAt": "2026-05-18"

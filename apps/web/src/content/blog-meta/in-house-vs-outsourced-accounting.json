@@ -15,6 +15,29 @@
     "ru": "Сравнительный анализ найма внутреннего бухгалтера и аутсорсинга бухгалтерии для ООО в Молдове. Реальные затраты, критерии выбора и рекомендации для 2026.",
     "en": "A comparative analysis of hiring an in-house accountant versus outsourcing accounting for an LLC in Moldova. Real costs, decision criteria, and recommendations for 2026."
   },
+  "keyPoints": {
+    "ro": [
+      "Un contabil intern costă cu 40–60% mai mult decât salariul brut; totalul ajustat depășește 400.000 MDL pe an la nivel mediu și 600.000 MDL pentru un contabil-șef.",
+      "Tarifele pentru contabilitate externalizată în 2026 variază de la 1.500–3.500 MDL/lună pentru un SRL micro până la 15.000–30.000 MDL/lună pentru activitate complexă.",
+      "Un SRL mediu plătește anual 84.000–180.000 MDL pentru servicii externalizate, adică între 21% și 45% din costul unui contabil intern echivalent.",
+      "Contabilul intern se justifică peste 30–40 de angajați și 500 de documente pe lună; între 30 și 50 de angajați, soluția hibridă este adesea optimă.",
+      "Pentru aproximativ 80% dintre SRL-urile active, cu sub 30 de angajați, externalizarea oferă raportul optim între cost, calitate și acces la expertiză."
+    ],
+    "ru": [
+      "Внутренний бухгалтер обходится на 40–60% дороже валовой зарплаты; итог превышает 400 000 MDL в год для среднего уровня и 600 000 MDL для главного бухгалтера.",
+      "Тарифы бухгалтерского аутсорсинга в 2026 году — от 1 500–3 500 MDL/месяц для микро-ООО до 15 000–30 000 MDL/месяц при сложной деятельности.",
+      "Среднее ООО платит за аутсорсинг 84 000–180 000 MDL в год — от 21% до 45% стоимости эквивалентного внутреннего бухгалтера.",
+      "Внутренний бухгалтер оправдан при более чем 30–40 сотрудниках и свыше 500 документов в месяц; при 30–50 сотрудниках часто оптимален гибридный подход.",
+      "Примерно для 80% действующих ООО — с менее чем 30 сотрудниками — аутсорсинг даёт оптимальное соотношение затрат, качества и доступа к экспертизе."
+    ],
+    "en": [
+      "An in-house accountant costs 40–60% more than the gross salary; the adjusted total exceeds 400,000 MDL a year at mid level and 600,000 MDL for a chief accountant.",
+      "Outsourced accounting tariffs in 2026 range from 1,500–3,500 MDL/month for a micro LLC to 15,000–30,000 MDL/month for complex activity.",
+      "A medium LLC pays 84,000–180,000 MDL a year for outsourced services, between 21% and 45% of the total cost of an equivalent in-house accountant.",
+      "An in-house accountant makes sense above 30–40 employees and 500 documents a month; between 30 and 50 employees, a hybrid set-up is often optimal.",
+      "For roughly 80% of active LLCs, those with under 30 employees, outsourcing offers the best ratio of cost, quality and access to expertise."
+    ]
+  },
   "category": {
     "ro": "Contabilitate",
     "ru": "Бухгалтерия",
@@ -22,7 +45,7 @@
   },
   "readTime": 10,
   "featured": false,
-  "author": "Oleg Balan",
+  "author": "Echipa ExpertCont",
   "cover": "/blog-inhouse-vs-outsourced.webp",
   "updated": "2026-04-27",
   "publishedAt": "2026-04-27"

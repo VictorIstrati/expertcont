@@ -15,6 +15,29 @@
     "ru": "Полный налоговый календарь для ООО в Молдове на 2026: все сроки подачи и оплаты, обязательные формы, специальные режимы (IT Park, независимый предприниматель), ежемесячные и годовые обязательства.",
     "en": "Complete tax calendar for LLCs in Moldova in 2026: all filing and payment deadlines, mandatory forms, special regimes (IT Park, independent entrepreneur), monthly and annual obligations."
   },
+  "keyPoints": {
+    "ro": [
+      "Majoritatea declarațiilor și plăților lunare ale unui SRL au termen la data de 25 a lunii următoare, mutat în prima zi lucrătoare dacă e nelucrătoare.",
+      "Lunar se depun IPC21 pentru salarii și dividende și TVA12 pentru plătitorii de TVA, iar rezidenții IT Park depun IU17.",
+      "Declarația anuală VEN12 pentru 2025 are termen 25 martie 2026, iar situațiile financiare anuale trebuie depuse până la 30 aprilie 2026.",
+      "Antreprenorii independenți primesc avizul de plată de la SFS până pe 10 și achită impozitul unic până pe 25 a lunii următoare.",
+      "Pragul de înregistrare ca plătitor de TVA este 1.500.000 MDL de la 1 ianuarie 2026 și 1.700.000 MDL de la 1 martie 2026."
+    ],
+    "ru": [
+      "Большинство ежемесячных деклараций и платежей ООО нужно подать и оплатить до 25 числа следующего месяца, а если это нерабочий день — до следующего рабочего.",
+      "Ежемесячно подаются IPC21 по зарплатам и дивидендам и TVA12 для плательщиков НДС, а резиденты IT Park подают IU17.",
+      "Годовая декларация VEN12 за 2025 год подаётся до 25 марта 2026 года, а годовая финансовая отчётность — до 30 апреля 2026 года.",
+      "Независимые предприниматели получают уведомление об уплате от ГНС до 10 числа и платят единый налог до 25 числа следующего месяца.",
+      "Порог обязательной регистрации плательщиком НДС — 1 500 000 MDL с 1 января 2026 года и 1 700 000 MDL с 1 марта 2026 года."
+    ],
+    "en": [
+      "Most of an LLC's monthly returns and payments are due by the 25th of the following month, moving to the next working day if needed.",
+      "Every month LLCs file IPC21 for salaries and dividends and TVA12 if they are VAT payers, while IT Park residents file IU17.",
+      "The annual VEN12 return for 2025 is due by 25 March 2026, and annual financial statements by 30 April 2026.",
+      "Independent entrepreneurs receive the STS payment notice by the 10th and pay the single tax by the 25th of the following month.",
+      "The mandatory VAT registration threshold is 1,500,000 MDL from 1 January 2026 and 1,700,000 MDL from 1 March 2026."
+    ]
+  },
   "category": {
     "ro": "Fiscalitate",
     "ru": "Налоги",
@@ -22,7 +45,7 @@
   },
   "readTime": 13,
   "featured": false,
-  "author": "Oleg Balan",
+  "author": "Echipa ExpertCont",
   "cover": "/blog-tax-calendar-2026.webp",
   "updated": "2026-05-25",
   "publishedAt": "2026-05-24"

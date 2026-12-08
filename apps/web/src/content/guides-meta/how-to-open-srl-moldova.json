@@ -15,6 +15,29 @@
     "ru": "Пошаговое руководство по регистрации ООО в Республике Молдова в 2026: документы, затраты, юридический адрес, уставный капитал, налоговые режимы, обязательства после регистрации. Вся актуальная информация.",
     "en": "Step-by-step guide to registering an LLC in the Republic of Moldova in 2026: documents, costs, registered office, share capital, tax regimes, post-registration obligations. All information up to date."
   },
+  "keyPoints": {
+    "ro": [
+      "Înregistrarea online la ASP durează 24 de ore lucrătoare, cu o taxă de circa 1.500 MDL, sau 4 ore la termen urgent, cu circa 3.000 MDL.",
+      "Bugetul total realist pentru deschiderea unui SRL este între 3.000 și 10.000 MDL, în funcție de structură și de asistența profesională.",
+      "Legea nr. 135/2007 nu impune un capital social minim, iar un SRL poate avea un singur asociat și niciun număr maxim de asociați.",
+      "Înregistrarea la SFS este automată, iar înregistrarea ca angajator la CNAS se face în maximum 7 zile de la primul contract de muncă.",
+      "Regimul fiscal se alege înaintea primei perioade de raportare: 12% impozit pe profit, 4% pe cifra de afaceri sau 7% impozit unic IT Park."
+    ],
+    "ru": [
+      "Онлайн-регистрация в АГУ занимает 24 рабочих часа при сборе около 1.500 MDL, а в срочном порядке — 4 рабочих часа за около 3.000 MDL.",
+      "Реалистичный общий бюджет на открытие ООО составляет от 3.000 до 10.000 MDL, в зависимости от структуры и профессионального сопровождения.",
+      "Закон №135/2007 не устанавливает минимального уставного капитала, а ООО может иметь одного участника и не имеет максимального числа участников.",
+      "Регистрация в ГНС происходит автоматически, а регистрация работодателем в CNAS — в течение максимум 7 дней после первого трудового договора.",
+      "Налоговый режим выбирается до первого отчётного периода: 12% налога на прибыль, 4% с оборота или единый налог IT Park 7%."
+    ],
+    "en": [
+      "Online PSA registration takes 24 working hours for a fee of about 1,500 MDL, or 4 working hours on the urgent track for about 3,000 MDL.",
+      "A realistic total budget for opening an LLC is between 3,000 and 10,000 MDL, depending on the structure and professional assistance.",
+      "Law no. 135/2007 sets no minimum share capital, and an LLC can have a single member with no maximum number of members.",
+      "Tax registration with the STS is automatic, while employer registration with CNAS must happen within 7 days of the first employment contract.",
+      "Choose the tax regime before the first reporting period: 12% tax on profit, 4% on turnover, or the 7% IT Park single tax."
+    ]
+  },
   "category": {
     "ro": "Antreprenoriat",
     "ru": "Предпринимательство",
@@ -22,7 +45,7 @@
   },
   "readTime": 16,
   "featured": true,
-  "author": "Oleg Balan",
+  "author": "Echipa ExpertCont",
   "cover": "/guide-open-srl-moldova.webp",
   "updated": "2026-05-25",
   "publishedAt": "2026-05-04"

@@ -15,6 +15,29 @@
     "ru": "Подробное сравнение ООО, ИП и нового режима независимого предпринимателя по Закону 228/2025. Затраты, обязанности и критерии выбора для 2026.",
     "en": "Detailed comparison of LLC, sole trader, and the new independent-entrepreneur regime introduced by Law 228/2025. Costs, obligations, and decision criteria for 2026."
   },
+  "keyPoints": {
+    "ro": [
+      "Dintre cele trei forme, doar SRL-ul este persoană juridică; la ÎI fondatorul răspunde nelimitat, cu întreaga sa avere personală.",
+      "SRL și ÎI plătesc 12% impozit pe venit sau pot aplica regimul de 4% pe cifra de afaceri, iar dividendele din SRL se impozitează cu 6%.",
+      "Antreprenorul independent, introdus prin Legea nr. 228/2025 din 1 ianuarie 2026, plătește 15% din venit până la 1.200.000 MDL și 35% peste.",
+      "Impozitul unic al antreprenorului independent înlocuiește impozitul pe venit, CAS, CNAM și taxele locale, fără dări de seamă, fără contabilitate obligatorie și fără angajați.",
+      "Un freelancer care lucrează exclusiv pentru un singur beneficiar, după program impus și în subordonare, poate fi reclasificat retroactiv de SFS ca angajat."
+    ],
+    "ru": [
+      "Из трёх форм только ООО является юридическим лицом; учредитель ИП отвечает по обязательствам всем своим личным имуществом.",
+      "ООО и ИП платят 12% налога на доход или могут применять режим 4% с оборота, а дивиденды ООО облагаются по ставке 6%.",
+      "Независимый предприниматель, введённый Законом №228/2025 с 1 января 2026 года, платит 15% с дохода до 1 200 000 MDL и 35% сверх.",
+      "Единый налог независимого предпринимателя заменяет налог на доход, CAS, CNAM и местные сборы: без отчётов, без обязательной бухгалтерии, но и без наёмных работников.",
+      "Фрилансера, работающего только на одного заказчика по установленному графику и в подчинении, ГНС может ретроактивно переквалифицировать в работника."
+    ],
+    "en": [
+      "Of the three forms, only the LLC is a legal person; a sole trader's founder is liable with their entire personal wealth.",
+      "LLCs and sole traders pay 12% income tax or may use the 4% turnover regime, and LLC dividends are taxed at 6%.",
+      "The independent entrepreneur regime, introduced by Law no. 228/2025 from 1 January 2026, taxes income at 15% up to 1,200,000 MDL and 35% above.",
+      "The independent entrepreneur's single tax replaces income tax, CAS, CNAM and local taxes, with zero tax reports, no mandatory accounting and no employees allowed.",
+      "A freelancer working exclusively for one beneficiary, on an imposed schedule and under subordination, may be retroactively reclassified by the STS as an employee."
+    ]
+  },
   "category": {
     "ro": "Antreprenoriat",
     "ru": "Предпринимательство",
@@ -22,7 +45,7 @@
   },
   "readTime": 11,
   "featured": false,
-  "author": "Oleg Balan",
+  "author": "Echipa ExpertCont",
   "cover": "/blog-srl-vs-ii.webp",
   "updated": "2026-05-25",
   "publishedAt": "2026-04-20"
