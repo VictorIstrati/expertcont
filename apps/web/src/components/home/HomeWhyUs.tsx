@@ -32,7 +32,7 @@ const strings: Record<Locale, LocaleStrings> = {
     items: [
       {
         icon: "award",
-        title: "15+ ani experiență",
+        title: "15+ ani de experiență cumulată",
         text: "Specializare cumulată în standardele contabile naționale și IFRS.",
       },
       {
@@ -63,7 +63,7 @@ const strings: Record<Locale, LocaleStrings> = {
     items: [
       {
         icon: "award",
-        title: "15+ лет опыта",
+        title: "15+ лет совокупного опыта",
         text: "Накопленная специализация по национальным стандартам бухучёта и МСФО.",
       },
       {
@@ -94,7 +94,7 @@ const strings: Record<Locale, LocaleStrings> = {
     items: [
       {
         icon: "award",
-        title: "15+ years of experience",
+        title: "15+ years of combined experience",
         text: "Cumulative expertise in national accounting standards and IFRS.",
       },
       {
