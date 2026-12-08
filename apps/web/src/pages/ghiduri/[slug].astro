@@ -3,12 +3,15 @@ import type { GetStaticPaths } from "astro";
 import { getCollection, render } from "astro:content";
 import ArticleDates from "../../components/article/ArticleDates.astro";
 import KeyPoints from "../../components/article/KeyPoints.astro";
+import LegalSources from "../../components/article/LegalSources.astro";
+import { legalSources } from "../../lib/legalActs";
 import Base from "../../layouts/Base.astro";
 import PageShell from "../../components/PageShell.astro";
 import { Container, Section, ImagePlaceholder, SectionHeader } from "@expertcont/ui";
 import { detailUrl, homeUrl, sectionUrl, type Locale } from "@expertcont/i18n";
 import { guidesDetailProps, type GuideMeta } from "../../lib/guidesDetailProps";
-import { articleJsonLd, breadcrumbListJsonLd } from "../../lib/jsonLd";
+import { faqFromMarkdown } from "../../lib/faqFromMarkdown";
+import { articleJsonLd, breadcrumbListJsonLd, faqPageJsonLd } from "../../lib/jsonLd";
 
 export const getStaticPaths = (async () => {
   const metas = await getCollection("guides-meta");
@@ -24,6 +27,7 @@ const locale: Locale = "ro";
 const allGuides = await getCollection("guides");
 const mdxEntry = allGuides.find((e) => e.data.contentId === meta.id && e.data.locale === "ro");
 const { Content } = await render(mdxEntry!);
+const faq = faqFromMarkdown(mdxEntry!.body);
 
 const siblings: Record<Locale, string> = {
   ro: detailUrl("guides", meta, "ro"),
@@ -44,6 +48,7 @@ const jsonLd = [
     description: meta.summaries[locale],
     datePublished: meta.publishedAt ?? meta.updated,
     dateModified: meta.updated,
+    citations: legalSources(meta.legalSources, locale),
     author: meta.author,
     locale,
     section: category,
@@ -53,6 +58,7 @@ const jsonLd = [
     { name: "Ghiduri", url: sectionUrl("guides", locale) },
     { name: meta.titles[locale], url: guidePath },
   ]),
+  ...(faq.length > 0 ? [faqPageJsonLd(faq)] : []),
 ];
 ---
 
@@ -120,6 +126,10 @@ const jsonLd = [
           <article class="text-lg leading-relaxed text-text-primary">
             <KeyPoints title={labels.keyPointsTitle} points={meta.keyPoints?.[locale]} />
             <Content />
+            <LegalSources
+              title={labels.legalSourcesTitle}
+              sources={legalSources(meta.legalSources, locale)}
+            />
             <div class="mt-12 rounded-lg bg-primary p-8 text-white">
               <h3 class="mb-3 text-white">{labels.inlineCtaTitle}</h3>
               <p class="mb-5 text-white/80">{labels.inlineCtaSubtitle}</p>

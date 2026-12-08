@@ -1,0 +1,29 @@
+---
+import type { LegalSource } from "../../lib/legalActs";
+
+interface Props {
+  title: string;
+  sources: LegalSource[];
+}
+
+const { title, sources } = Astro.props;
+---
+
+{
+  sources.length > 0 && (
+    <section class="mt-12 border-t border-border pt-6" aria-label={title}>
+      <h2 class="mb-3 mt-0 text-xs font-bold uppercase tracking-widest text-text-secondary">
+        {title}
+      </h2>
+      <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-sm">
+        {sources.map((s) => (
+          <li>
+            <a href={s.url} target="_blank" rel="noopener" class="text-primary">
+              {s.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

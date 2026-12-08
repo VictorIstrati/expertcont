@@ -1,4 +1,5 @@
 import { getCollection } from "astro:content";
+import type { LegalActKey } from "./legalActs";
 import { detailUrl, sectionUrl, type Locale, type ContentMeta } from "@expertcont/i18n";
 
 export interface BlogMeta extends ContentMeta {
@@ -9,6 +10,7 @@ export interface BlogMeta extends ContentMeta {
   author?: string;
   cover?: string;
   keyPoints?: { ro: string[]; ru: string[]; en: string[] };
+  legalSources?: LegalActKey[];
   uk?: { slug: string; title: string; summary: string; category: string; keyPoints?: string[] };
 }
 
@@ -21,6 +23,7 @@ interface DetailLabels {
   readTimeLabel: string;
   updatedLabel: string;
   keyPointsTitle: string;
+  legalSourcesTitle: string;
   tocLabel: string;
   similarLabel: string;
   continueReadingEyebrow: string;
@@ -36,6 +39,7 @@ const LABELS: Record<Locale, DetailLabels> = {
     readTimeLabel: "min citire",
     updatedLabel: "Actualizat",
     keyPointsTitle: "Pe scurt",
+    legalSourcesTitle: "Surse legislative",
     tocLabel: "Cuprins",
     similarLabel: "Articole similare",
     continueReadingEyebrow: "Continuă lectura",
@@ -50,6 +54,7 @@ const LABELS: Record<Locale, DetailLabels> = {
     readTimeLabel: "мин чтения",
     updatedLabel: "Обновлено",
     keyPointsTitle: "Коротко",
+    legalSourcesTitle: "Нормативные акты",
     tocLabel: "Содержание",
     similarLabel: "Похожие статьи",
     continueReadingEyebrow: "Продолжить чтение",
@@ -64,6 +69,7 @@ const LABELS: Record<Locale, DetailLabels> = {
     readTimeLabel: "min read",
     updatedLabel: "Updated",
     keyPointsTitle: "Key takeaways",
+    legalSourcesTitle: "Legal sources",
     tocLabel: "Contents",
     similarLabel: "Related articles",
     continueReadingEyebrow: "Continue reading",

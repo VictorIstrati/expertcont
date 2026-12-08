@@ -1,4 +1,5 @@
 import { defineCollection, z } from "astro:content";
+import { LEGAL_ACT_KEYS } from "../lib/legalActs";
 
 const localeMap = z.object({
   ro: z.string(),
@@ -72,6 +73,7 @@ const blogMeta = defineCollection({
     author: z.string().optional(),
     cover: z.string().optional(),
     keyPoints: keyPointsMap.optional(),
+    legalSources: z.array(z.enum(LEGAL_ACT_KEYS)).optional(),
     uk: z
       .object({
         slug: z.string(),
@@ -96,6 +98,7 @@ const guidesMeta = defineCollection({
     author: z.string().optional(),
     cover: z.string().optional(),
     keyPoints: keyPointsMap.optional(),
+    legalSources: z.array(z.enum(LEGAL_ACT_KEYS)).optional(),
   }),
 });
 const pagesMeta = defineCollection({

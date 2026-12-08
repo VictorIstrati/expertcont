@@ -38,6 +38,12 @@
       "The beneficial owner is declared to the ASP and updated whenever shareholders change, and at the bank as well."
     ]
   },
+  "legalSources": [
+    "1163/1997",
+    "287/2017",
+    "135/2007",
+    "62/2008"
+  ],
   "category": {
     "ro": "Contabilitate",
     "ru": "Бухгалтерия",

@@ -38,6 +38,15 @@
       "Choose the tax regime before the first reporting period: 12% tax on profit, 4% on turnover, or the 7% IT Park single tax."
     ]
   },
+  "legalSources": [
+    "135/2007",
+    "1163/1997",
+    "228/2025",
+    "229/2023",
+    "318/2025",
+    "139/2025",
+    "212/2023"
+  ],
   "category": {
     "ro": "Antreprenoriat",
     "ru": "Предпринимательство",

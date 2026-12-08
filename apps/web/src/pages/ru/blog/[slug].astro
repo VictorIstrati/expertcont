@@ -3,6 +3,8 @@ import type { GetStaticPaths } from "astro";
 import { getCollection, render } from "astro:content";
 import ArticleDates from "../../../components/article/ArticleDates.astro";
 import KeyPoints from "../../../components/article/KeyPoints.astro";
+import LegalSources from "../../../components/article/LegalSources.astro";
+import { legalSources } from "../../../lib/legalActs";
 import Base from "../../../layouts/Base.astro";
 import PageShell from "../../../components/PageShell.astro";
 import { Container, Section, ImagePlaceholder, SectionHeader } from "@expertcont/ui";
@@ -44,6 +46,7 @@ const jsonLd = [
     description: meta.summaries[locale],
     datePublished: meta.publishedAt,
     dateModified: meta.updated,
+    citations: legalSources(meta.legalSources, locale),
     author: meta.author,
     locale,
     section: category,
@@ -128,6 +131,10 @@ const jsonLd = [
           <article class="text-lg leading-relaxed text-text-primary">
             <KeyPoints title={labels.keyPointsTitle} points={meta.keyPoints?.[locale]} />
             <Content />
+            <LegalSources
+              title={labels.legalSourcesTitle}
+              sources={legalSources(meta.legalSources, locale)}
+            />
             <div class="mt-12 rounded-lg bg-primary p-8 text-white">
               <h3 class="mb-3 text-white">{labels.inlineCtaTitle}</h3>
               <p class="mb-5 text-white/80">{labels.inlineCtaSubtitle}</p>

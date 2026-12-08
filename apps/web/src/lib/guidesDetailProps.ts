@@ -1,4 +1,5 @@
 import { getCollection } from "astro:content";
+import type { LegalActKey } from "./legalActs";
 import { detailUrl, sectionUrl, type Locale, type ContentMeta } from "@expertcont/i18n";
 
 export interface GuideMeta extends ContentMeta {
@@ -9,6 +10,7 @@ export interface GuideMeta extends ContentMeta {
   author?: string;
   cover?: string;
   keyPoints?: { ro: string[]; ru: string[]; en: string[] };
+  legalSources?: LegalActKey[];
 }
 
 interface DetailLabels {
@@ -16,6 +18,7 @@ interface DetailLabels {
   readTimeLabel: string;
   updatedLabel: string;
   keyPointsTitle: string;
+  legalSourcesTitle: string;
   tocLabel: string;
   similarLabel: string;
   noRelatedFallback: string;
@@ -32,6 +35,7 @@ const LABELS: Record<Locale, DetailLabels> = {
     readTimeLabel: "min citire",
     updatedLabel: "Actualizat",
     keyPointsTitle: "Pe scurt",
+    legalSourcesTitle: "Surse legislative",
     tocLabel: "Cuprins",
     similarLabel: "Ghiduri similare",
     noRelatedFallback: "Mai multe ghiduri practice vor fi disponibile în curând.",
@@ -47,6 +51,7 @@ const LABELS: Record<Locale, DetailLabels> = {
     readTimeLabel: "мин чтения",
     updatedLabel: "Обновлено",
     keyPointsTitle: "Коротко",
+    legalSourcesTitle: "Нормативные акты",
     tocLabel: "Содержание",
     similarLabel: "Похожие руководства",
     noRelatedFallback: "Скоро будут доступны другие практические руководства.",
@@ -62,6 +67,7 @@ const LABELS: Record<Locale, DetailLabels> = {
     readTimeLabel: "min read",
     updatedLabel: "Updated",
     keyPointsTitle: "Key takeaways",
+    legalSourcesTitle: "Legal sources",
     tocLabel: "Contents",
     similarLabel: "Related guides",
     noRelatedFallback: "More practical guides will be available soon.",
