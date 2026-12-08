@@ -1,6 +1,8 @@
 ---
 import type { GetStaticPaths } from "astro";
 import { getCollection, render } from "astro:content";
+import ArticleDates from "../../../components/article/ArticleDates.astro";
+import KeyPoints from "../../../components/article/KeyPoints.astro";
 import Base from "../../../layouts/Base.astro";
 import PageShell from "../../../components/PageShell.astro";
 import { Container, Section, ImagePlaceholder, SectionHeader } from "@expertcont/ui";
@@ -86,7 +88,11 @@ const jsonLd = [
           {meta.titles[locale]}
         </h1>
         <div class="mb-8 flex flex-wrap items-center gap-4 text-sm text-text-secondary">
-          <span>{meta.publishedAt}</span>
+          <ArticleDates
+            published={meta.publishedAt}
+            updated={meta.updated}
+            updatedLabel={labels.updatedLabel}
+          />
           <span>·</span>
           <span>{meta.readTime} {labels.readTimeLabel}</span>
           {
@@ -120,6 +126,7 @@ const jsonLd = [
       <Container>
         <div class="grid grid-cols-1 gap-16 lg:grid-cols-[2fr_1fr]">
           <article class="text-lg leading-relaxed text-text-primary">
+            <KeyPoints title={labels.keyPointsTitle} points={meta.keyPoints?.[locale]} />
             <Content />
             <div class="mt-12 rounded-lg bg-primary p-8 text-white">
               <h3 class="mb-3 text-white">{labels.inlineCtaTitle}</h3>

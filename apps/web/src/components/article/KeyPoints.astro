@@ -1,0 +1,23 @@
+---
+interface Props {
+  title: string;
+  points?: readonly string[];
+}
+
+const { title, points } = Astro.props;
+---
+
+{
+  points && points.length > 0 && (
+    <aside class="card mb-10 border-l-4 border-l-accent p-6" aria-label={title}>
+      <h2 class="mb-4 mt-0 text-xs font-bold uppercase tracking-widest text-text-secondary">
+        {title}
+      </h2>
+      <ul class="m-0 flex list-disc flex-col gap-2 pl-5 text-base leading-relaxed">
+        {points.map((p) => (
+          <li>{p}</li>
+        ))}
+      </ul>
+    </aside>
+  )
+}

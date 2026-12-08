@@ -56,7 +56,7 @@ export function articleJsonLd(a: ArticleInput) {
       name: "ExpertCont",
       logo: { "@type": "ImageObject", url: `${SITE_URL}/logos/logo-vertical.png` },
     },
-    ...(a.author ? { author: { "@type": "Person", name: a.author } } : {}),
+    ...(a.author ? { author: { "@type": "Organization", name: a.author, url: SITE_URL } } : {}),
     ...(a.section ? { articleSection: a.section } : {}),
   };
 }

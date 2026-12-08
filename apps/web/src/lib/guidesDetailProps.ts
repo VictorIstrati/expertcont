@@ -6,12 +6,16 @@ export interface GuideMeta extends ContentMeta {
   category: { ro: string; ru: string; en: string };
   readTime: number;
   featured?: boolean;
+  author?: string;
   cover?: string;
+  keyPoints?: { ro: string[]; ru: string[]; en: string[] };
 }
 
 interface DetailLabels {
   backToAll: string;
   readTimeLabel: string;
+  updatedLabel: string;
+  keyPointsTitle: string;
   tocLabel: string;
   similarLabel: string;
   noRelatedFallback: string;
@@ -26,6 +30,8 @@ const LABELS: Record<Locale, DetailLabels> = {
   ro: {
     backToAll: "← Toate ghidurile",
     readTimeLabel: "min citire",
+    updatedLabel: "Actualizat",
+    keyPointsTitle: "Pe scurt",
     tocLabel: "Cuprins",
     similarLabel: "Ghiduri similare",
     noRelatedFallback: "Mai multe ghiduri practice vor fi disponibile în curând.",
@@ -39,6 +45,8 @@ const LABELS: Record<Locale, DetailLabels> = {
   ru: {
     backToAll: "← Все руководства",
     readTimeLabel: "мин чтения",
+    updatedLabel: "Обновлено",
+    keyPointsTitle: "Коротко",
     tocLabel: "Содержание",
     similarLabel: "Похожие руководства",
     noRelatedFallback: "Скоро будут доступны другие практические руководства.",
@@ -52,6 +60,8 @@ const LABELS: Record<Locale, DetailLabels> = {
   en: {
     backToAll: "← All guides",
     readTimeLabel: "min read",
+    updatedLabel: "Updated",
+    keyPointsTitle: "Key takeaways",
     tocLabel: "Contents",
     similarLabel: "Related guides",
     noRelatedFallback: "More practical guides will be available soon.",

@@ -6,6 +6,12 @@ const localeMap = z.object({
   en: z.string(),
 });
 
+const keyPointsMap = z.object({
+  ro: z.array(z.string()).min(2),
+  ru: z.array(z.string()).min(2),
+  en: z.array(z.string()).min(2),
+});
+
 const baseMeta = z.object({
   id: z.string(),
   slugs: localeMap,
@@ -65,12 +71,14 @@ const blogMeta = defineCollection({
     featured: z.boolean().optional(),
     author: z.string().optional(),
     cover: z.string().optional(),
+    keyPoints: keyPointsMap.optional(),
     uk: z
       .object({
         slug: z.string(),
         title: z.string(),
         summary: z.string(),
         category: z.string(),
+        keyPoints: z.array(z.string()).min(2).optional(),
       })
       .optional(),
   }),
@@ -85,7 +93,9 @@ const guidesMeta = defineCollection({
     category: localeMap,
     readTime: z.number().int().positive(),
     featured: z.boolean().optional(),
+    author: z.string().optional(),
     cover: z.string().optional(),
+    keyPoints: keyPointsMap.optional(),
   }),
 });
 const pagesMeta = defineCollection({

@@ -1,0 +1,26 @@
+---
+interface Props {
+  published?: string;
+  updated?: string;
+  updatedLabel: string;
+}
+
+const { published, updated, updatedLabel } = Astro.props;
+const showUpdated = !!updated && updated !== published;
+---
+
+{
+  published && (
+    <span>
+      <time datetime={published}>{published}</time>
+    </span>
+  )
+}
+{published && showUpdated && <span>·</span>}
+{
+  showUpdated && (
+    <span>
+      {updatedLabel} <time datetime={updated}>{updated}</time>
+    </span>
+  )
+}

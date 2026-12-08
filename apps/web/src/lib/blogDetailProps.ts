@@ -8,7 +8,8 @@ export interface BlogMeta extends ContentMeta {
   featured?: boolean;
   author?: string;
   cover?: string;
-  uk?: { slug: string; title: string; summary: string; category: string };
+  keyPoints?: { ro: string[]; ru: string[]; en: string[] };
+  uk?: { slug: string; title: string; summary: string; category: string; keyPoints?: string[] };
 }
 
 export function ukBlogPath(meta: BlogMeta): string | undefined {
@@ -18,6 +19,8 @@ export function ukBlogPath(meta: BlogMeta): string | undefined {
 interface DetailLabels {
   backToAll: string;
   readTimeLabel: string;
+  updatedLabel: string;
+  keyPointsTitle: string;
   tocLabel: string;
   similarLabel: string;
   continueReadingEyebrow: string;
@@ -31,6 +34,8 @@ const LABELS: Record<Locale, DetailLabels> = {
   ro: {
     backToAll: "← Toate articolele",
     readTimeLabel: "min citire",
+    updatedLabel: "Actualizat",
+    keyPointsTitle: "Pe scurt",
     tocLabel: "Cuprins",
     similarLabel: "Articole similare",
     continueReadingEyebrow: "Continuă lectura",
@@ -43,6 +48,8 @@ const LABELS: Record<Locale, DetailLabels> = {
   ru: {
     backToAll: "← Все статьи",
     readTimeLabel: "мин чтения",
+    updatedLabel: "Обновлено",
+    keyPointsTitle: "Коротко",
     tocLabel: "Содержание",
     similarLabel: "Похожие статьи",
     continueReadingEyebrow: "Продолжить чтение",
@@ -55,6 +62,8 @@ const LABELS: Record<Locale, DetailLabels> = {
   en: {
     backToAll: "← All articles",
     readTimeLabel: "min read",
+    updatedLabel: "Updated",
+    keyPointsTitle: "Key takeaways",
     tocLabel: "Contents",
     similarLabel: "Related articles",
     continueReadingEyebrow: "Continue reading",
