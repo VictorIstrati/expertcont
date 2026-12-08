@@ -183,9 +183,9 @@ export default defineConfig({
     sitemap({
       serialize(item) {
         // Strip trailing slashes so <loc> matches our canonicals (Base.astro
-        // uses path without trailing slash).
-        const url = item.url.replace(/\/$/, "") || `${SITE}/`;
-        const path = normalizePath(url);
+        // uses path without trailing slash); the home canonical keeps its "/".
+        const path = normalizePath(item.url);
+        const url = path === "/" ? `${SITE}/` : item.url.replace(/\/$/, "");
         const match = alternateIndex.get(path);
         if (!match) return { ...item, url };
         const links = LOCALES.map((locale) => ({
