@@ -155,7 +155,10 @@ export interface LegalSource {
   url: string;
 }
 
-export function legalSources(keys: readonly LegalActKey[] | undefined, locale: ActLocale): LegalSource[] {
+export function legalSources(
+  keys: readonly LegalActKey[] | undefined,
+  locale: ActLocale,
+): LegalSource[] {
   if (!keys) return [];
   const nameLocale: Locale = locale === "uk" ? "ru" : locale;
   const lang = locale === "ru" || locale === "uk" ? "ru" : "ro";

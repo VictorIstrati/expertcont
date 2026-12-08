@@ -38,11 +38,7 @@
       "For roughly 80% of active LLCs, those with under 30 employees, outsourcing offers the best ratio of cost, quality and access to expertise."
     ]
   },
-  "legalSources": [
-    "1163/1997",
-    "228/2025",
-    "318/2025"
-  ],
+  "legalSources": ["1163/1997", "228/2025", "318/2025"],
   "category": {
     "ro": "Contabilitate",
     "ru": "Бухгалтерия",
