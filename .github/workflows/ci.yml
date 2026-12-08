@@ -64,7 +64,7 @@ jobs:
         if: github.event_name == 'release'
         uses: supabase/setup-cli@v1
         with:
-          version: latest
+          version: 2.122.0
 
       - name: Apply database migrations
         if: github.event_name == 'release'
