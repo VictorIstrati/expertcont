@@ -64,7 +64,7 @@ function PricingInner({
 
       <AddOnsTable title={addOnsTitle} addOns={addOns} />
 
-      <PricingFaq items={faq} />
+      <PricingFaq items={faq} locale={locale} />
 
       <PricingCta title={ctaTitle} subtitle={ctaSubtitle} button={ctaButton} href={ctaHref} />
     </main>
