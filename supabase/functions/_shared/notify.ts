@@ -84,6 +84,22 @@ function row(label: string, value: string | number | null | undefined): string {
   return `*${label}:* ${String(value)}\n`;
 }
 
+const chisinauTime = new Intl.DateTimeFormat("ro-RO", {
+  timeZone: "Europe/Chisinau",
+  weekday: "short",
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+  hour: "2-digit",
+  minute: "2-digit",
+});
+
+function formatPreferredAt(iso: string | null): string {
+  if (!iso) return "—";
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? iso : `${chisinauTime.format(d)} (Chișinău)`;
+}
+
 function renderMessage(payload: NotifyPayload): string {
   const head = `*${HEADINGS[payload.kind]}*\n\n`;
   switch (payload.kind) {
@@ -105,7 +121,7 @@ function renderMessage(payload: NotifyPayload): string {
         head +
         row("Name", s.name) +
         row("Rating", `${stars} (${s.rating}/5)`) +
-        row("Title", s.title) +
+        row("Role / company", s.title) +
         (s.content ? `\n${s.content.slice(0, 3500)}` : "")
       );
     }
@@ -116,7 +132,7 @@ function renderMessage(payload: NotifyPayload): string {
         row("Name", s.name) +
         row("Phone", s.phone) +
         row("Email", s.email) +
-        row("Preferred at", s.preferred_at ?? "—") +
+        row("Preferred at", formatPreferredAt(s.preferred_at)) +
         (s.notes ? `\n${s.notes.slice(0, 3500)}` : "")
       );
     }
@@ -181,7 +197,12 @@ function renderMessage(payload: NotifyPayload): string {
         row("Name", s.name) +
         row("Phone", s.phone) +
         row("Email", s.email) +
-        row("Total", `${fmt(s.total_mdl)} MDL/mo`) +
+        row(
+          "Total",
+          s.items.length === 0
+            ? "No services selected in the calculator, discuss by phone"
+            : `${fmt(s.total_mdl)} MDL/mo`,
+        ) +
         itemsBlock +
         (s.message ? `\n\n*Message:*\n${s.message.slice(0, 3500)}` : "")
       );
