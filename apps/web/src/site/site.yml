@@ -35,6 +35,15 @@ business:
     facebook: "https://www.facebook.com/expertcont.md"
     linkedin: "https://www.linkedin.com/company/expertcont"
     instagram: "https://www.instagram.com/expertcont.md"
+  # Sister brand run by the same legal entity: data-protection compliance under
+  # Law No. 195/2024. Used for the JSON-LD `brand`, the footer line and llms.txt.
+  # Not a sameAs: it is a different brand, not another profile of ExpertCont.
+  dataProtection:
+    name: "conformitate.md"
+    url:
+      ro: "https://conformitate.md/"
+      ru: "https://conformitate.md/ru"
+      en: "https://conformitate.md/en"
   # Postal address as structured parts. Helpers in site/index.ts compose them into
   # short ("street, city") or full ("street, city, postalCode, country") strings.
   # JSON-LD in Base.astro reads street/city/postalCode/countryCode directly.

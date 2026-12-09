@@ -214,6 +214,7 @@ function buildKeyFacts() {
       .join(", ")}; from ${minPrice} MDL/month`,
     `Clients: SRL, SA, ÎI, NGOs and IT Park residents in Moldova, including companies with foreign founders`,
     `Services: accounting and tax reporting, payroll and HR, legal, financial audit, business consulting, IT`,
+    `Related site: ${b.dataProtection.name} (${b.dataProtection.url.ro}; ru ${b.dataProtection.url.ru}, en ${b.dataProtection.url.en}), the same company's personal data protection compliance service under Moldova's Law No. 195/2024`,
   ];
   return ["## Key facts", "", ...facts.map((f) => `- ${f}`), ""];
 }

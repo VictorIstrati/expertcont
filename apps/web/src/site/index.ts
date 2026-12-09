@@ -74,6 +74,10 @@ const SiteSchema = z.object({
       linkedin: z.string(),
       instagram: z.string(),
     }),
+    dataProtection: z.object({
+      name: z.string(),
+      url: z.object({ ro: z.string().url(), ru: z.string().url(), en: z.string().url() }),
+    }),
     address: z.object({
       street: localized,
       city: localized,
