@@ -65,4 +65,15 @@ describe("Footer", () => {
     const link = screen.getByRole("link", { name: "Data protection" });
     expect(link).toHaveAttribute("href", "/en/data-protection");
   });
+
+  it("links to conformitate.md when a data-protection URL is given", () => {
+    renderWithI18n(footer({ locale: "ru", dataProtectionUrl: "https://conformitate.md/ru" }));
+    const link = screen.getByRole("link", { name: "conformitate.md" });
+    expect(link).toHaveAttribute("href", "https://conformitate.md/ru");
+  });
+
+  it("omits the conformitate.md line without a data-protection URL", () => {
+    renderWithI18n(footer({ locale: "ro" }));
+    expect(screen.queryByRole("link", { name: "conformitate.md" })).toBeNull();
+  });
 });

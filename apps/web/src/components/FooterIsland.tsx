@@ -8,9 +8,10 @@ interface Props {
   address: string;
   phone: string;
   email: string;
+  dataProtectionUrl: string;
 }
 
-export default function FooterIsland({ locale, address, phone, email }: Props) {
+export default function FooterIsland({ locale, address, phone, email, dataProtectionUrl }: Props) {
   return (
     <I18nRoot locale={locale}>
       <Footer
@@ -18,6 +19,7 @@ export default function FooterIsland({ locale, address, phone, email }: Props) {
         address={address}
         phone={phone}
         email={email}
+        dataProtectionUrl={dataProtectionUrl}
         onCookieSettings={openCookieSettings}
       />
     </I18nRoot>

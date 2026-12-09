@@ -31,6 +31,7 @@ export default function AppShell({ locale, activeSection, siblings, children }: 
         address={addressShort(locale)}
         phone={site.business.phone}
         email={site.business.email}
+        dataProtectionUrl={site.business.dataProtection.url[locale]}
       />
     </I18nRoot>
   );

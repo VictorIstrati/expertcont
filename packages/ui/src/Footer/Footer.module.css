@@ -38,6 +38,21 @@
   color: rgba(255, 255, 255, 0.85);
 }
 
+.brandCol .related {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.related a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.related a:hover {
+  color: #fff;
+}
+
 .colTitle {
   font-size: 12px;
   font-weight: 700;

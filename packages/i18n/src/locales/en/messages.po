@@ -192,6 +192,11 @@ msgstr "Date & Time"
 msgid "Data protection"
 msgstr "Data protection"
 
+#. Footer line linking to conformitate.md, the same company's data-protection compliance site. Law 195/2024 is Moldova's personal data protection law.
+#: ../ui/src/Footer/Footer.tsx
+msgid "Data protection (Law 195/2024): <0>conformitate.md</0>"
+msgstr "Data protection (Law No. 195/2024): <0>conformitate.md</0>"
+
 #: ../../apps/web/src/components/modals/booking/strings.ts
 msgid "Date contact"
 msgstr "Contact details"

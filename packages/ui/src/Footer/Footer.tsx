@@ -14,9 +14,18 @@ export interface FooterProps {
   phone: string;
   email: string;
   onCookieSettings?: () => void;
+  /** conformitate.md (data-protection service of the same company) in the page's locale. */
+  dataProtectionUrl?: string;
 }
 
-export function Footer({ locale, address, phone, email, onCookieSettings }: FooterProps) {
+export function Footer({
+  locale,
+  address,
+  phone,
+  email,
+  onCookieSettings,
+  dataProtectionUrl,
+}: FooterProps) {
   const year = new Date().getFullYear();
 
   return (
@@ -46,6 +55,13 @@ export function Footer({ locale, address, phone, email, onCookieSettings }: Foot
                 {email}
               </div>
             </div>
+            {dataProtectionUrl ? (
+              <p className={styles.related}>
+                <Trans comment="Footer line linking to conformitate.md, the same company's data-protection compliance site. Law 195/2024 is Moldova's personal data protection law.">
+                  Data protection (Law 195/2024): <a href={dataProtectionUrl}>conformitate.md</a>
+                </Trans>
+              </p>
+            ) : null}
           </div>
 
           {/* Services column */}

@@ -36,6 +36,7 @@ const cookiePolicyHref = sectionUrl("cookies", locale);
   address={addressShort(locale)}
   phone={site.business.phone}
   email={site.business.email}
+  dataProtectionUrl={site.business.dataProtection.url[locale]}
 />
 <CookieBanner client:idle locale={locale} policyHref={cookiePolicyHref} />
 <ModalsHost client:idle locale={locale} />
